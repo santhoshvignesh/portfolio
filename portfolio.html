@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vignesh A - Full-Stack Developer Portfolio</title>
+  <link rel="stylesheet" href="portfolio-style.css" />
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="logo">Vignesh A</div>
+      <ul class="nav-menu">
+        <li><a href="#hero" class="nav-link">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION WITH CANVAS ANIMATION -->
+  <section id="hero" class="hero-section">
+    <canvas id="scroll-canvas"></canvas>
+    <div class="hero-content">
+      <h1 class="hero-name">Vignesh A</h1>
+      <h2 class="hero-title">Full-Stack Developer | UI Designer</h2>
+      <p class="hero-tagline">Building responsive and dynamic web applications with React, JavaScript, and modern design principles.</p>
+      <div class="hero-buttons">
+        <a href="#projects" class="btn btn-primary">View Projects</a>
+        <a href="#contact" class="btn btn-secondary">Contact Me</a>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <span>Scroll Down</span>
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+
+  <!-- ABOUT SECTION -->
+  <section id="about" class="section about-section">
+    <div class="container">
+      <h2 class="section-title">About Me</h2>
+      <div class="about-content">
+        <p class="about-text">
+          Full-Stack Developer and Freelancing Graphic Designer with expertise in React, JavaScript, Express.js, MySQL, Figma, and Photoshop. I enjoy building responsive and dynamic web applications and creating user-friendly, visually appealing designs, while being eager to learn and improve continuously.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS SECTION -->
+  <section id="skills" class="section skills-section">
+    <div class="container">
+      <h2 class="section-title">Skills & Tech Stack</h2>
+      <div class="skills-grid">
+        
+        <div class="skill-card">
+          <div class="skill-icon">💻</div>
+          <h3>Frontend Development</h3>
+          <ul class="skill-list">
+            <li>React</li>
+            <li>JavaScript</li>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>React Native</li>
+          </ul>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon">⚙️</div>
+          <h3>Backend Development</h3>
+          <ul class="skill-list">
+            <li>Express.js</li>
+            <li>MySQL</li>
+            <li>Full-Stack Development</li>
+          </ul>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon">🎨</div>
+          <h3>Design & UI/UX</h3>
+          <ul class="skill-list">
+            <li>Figma</li>
+            <li>UI/UX Design</li>
+            <li>Adobe Photoshop</li>
+            <li>Adobe Illustrator</li>
+            <li>Graphic Design</li>
+          </ul>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon">🔧</div>
+          <h3>Tools & Others</h3>
+          <ul class="skill-list">
+            <li>Git and GitHub</li>
+            <li>App Development</li>
+            <li>Java (Programming Language)</li>
+          </ul>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon">🌍</div>
+          <h3>Languages</h3>
+          <ul class="skill-list">
+            <li>English</li>
+            <li>Tamil</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE SECTION -->
+  <section id="experience" class="section experience-section">
+    <div class="container">
+      <h2 class="section-title">Experience & Courses</h2>
+      <div class="timeline">
+        
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-date">Internship</div>
+            <h3>UI/UX Design Intern</h3>
+            <h4>Softnova Technology Pvt. Ltd.</h4>
+            <ul class="experience-list">
+              <li>Redesigned Softnova Academy website using Figma</li>
+              <li>Focused on clean and responsive layout with improved navigation</li>
+              <li>Collaborated with the design team to create interactive course sections</li>
+              <li>Maintained consistent visual elements throughout the design</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-date">Course</div>
+            <h3>Full-Stack Development Course</h3>
+            <h4>Novitech R&D Pvt Ltd</h4>
+            <ul class="experience-list">
+              <li>Comprehensive training in modern web development technologies</li>
+              <li>Hands-on experience with React, Express.js, and MySQL</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-date">Course</div>
+            <h3>Photoshop Crash Course</h3>
+            <h4>A&M Edu Solutions</h4>
+            <ul class="experience-list">
+              <li>Intensive training in Adobe Photoshop techniques</li>
+              <li>Developed skills in graphic design and image editing</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS SECTION -->
+  <section id="projects" class="section projects-section">
+    <div class="container">
+      <h2 class="section-title">Projects</h2>
+      <div class="projects-grid">
+        
+        <div class="project-card">
+          <div class="project-icon">🎯</div>
+          <h3>Code Quest</h3>
+          <p>Web-based coding platform for skill training. Built and managed using React and Firebase with front-end updates and integrated features to support learning.</p>
+          <div class="project-tags">
+            <span class="tag">React</span>
+            <span class="tag">Firebase</span>
+            <span class="tag">Education</span>
+          </div>
+          <a href="https://acgcet-codequest.web.app" target="_blank" class="project-link">View Project →</a>
+        </div>
+
+        <div class="project-card">
+          <div class="project-icon">🌐</div>
+          <h3>Synergy Website</h3>
+          <p>Freelance team project where I worked as a Front-End Developer. Designed and developed responsive web interfaces using React with CSS animations.</p>
+          <div class="project-tags">
+            <span class="tag">React</span>
+            <span class="tag">CSS</span>
+            <span class="tag">Freelance</span>
+          </div>
+          <a href="https://synergyworld-malaysia.org/" target="_blank" class="project-link">View Project →</a>
+        </div>
+
+        <div class="project-card">
+          <div class="project-icon">🪑</div>
+          <h3>Furniture Shop Web Design</h3>
+          <p>Modern, responsive UI/UX design for an online furniture store created using Figma and Photoshop.</p>
+          <div class="project-tags">
+            <span class="tag">Figma</span>
+            <span class="tag">UI/UX</span>
+            <span class="tag">Photoshop</span>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-icon">🎓</div>
+          <h3>Softnova Academy Redesign</h3>
+          <p>Complete website redesign for Softnova Academy with clean, responsive layout and improved navigation. Created interactive course sections with consistent visual elements.</p>
+          <div class="project-tags">
+            <span class="tag">Figma</span>
+            <span class="tag">UI/UX</span>
+            <span class="tag">Web Design</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION SECTION -->
+  <section id="education" class="section education-section">
+    <div class="container">
+      <h2 class="section-title">Education</h2>
+      <div class="education-content">
+        
+        <div class="education-card">
+          <h3>B.E. Computer Science and Engineering</h3>
+          <h4>Alagappa Chettiar Government College of Engineering and Technology (ACGCET), Karaikudi</h4>
+          <p class="education-year">2022 – 2026</p>
+          <p class="education-grade">CGPA: 7.1820</p>
+        </div>
+
+        <div class="education-card">
+          <h3>Higher Secondary Certificate (HSC)</h3>
+          <h4>V.R. Veerappa Memorial Higher Secondary School, Peravurani</h4>
+          <p class="education-year">2021 – 2022</p>
+          <p class="education-grade">87.3%</p>
+        </div>
+
+        <div class="education-card">
+          <h3>Secondary School Leaving Certificate (SSLC)</h3>
+          <h4>V.R. Veerappa Memorial Higher Secondary School, Peravurani</h4>
+          <p class="education-year">2019 – 2020</p>
+          <p class="education-grade">88.4%</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section id="contact" class="section contact-section">
+    <div class="container">
+      <h2 class="section-title">Get In Touch</h2>
+      <div class="contact-content">
+        
+        <div class="contact-info">
+          
+          <div class="contact-item">
+            <div class="contact-icon">📱</div>
+            <div>
+              <h3>Phone</h3>
+              <p>+91 6379163916</p>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon">📧</div>
+            <div>
+              <h3>Email</h3>
+              <p><a href="mailto:santhoshvignesh791@gmail.com">santhoshvignesh791@gmail.com</a></p>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon">📍</div>
+            <div>
+              <h3>Location</h3>
+              <p>Peravurani, Thanjavur District, Tamil Nadu, India</p>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon">💻</div>
+            <div>
+              <h3>GitHub</h3>
+              <p><a href="https://github.com/santhoshvignesh" target="_blank">github.com/santhoshvignesh</a></p>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon">🔗</div>
+            <div>
+              <h3>LinkedIn</h3>
+              <p><a href="https://www.linkedin.com/in/vignesh-a-devdesign" target="_blank">linkedin.com/in/vignesh-a-devdesign</a></p>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon">🌐</div>
+            <div>
+              <h3>Portfolio</h3>
+              <p><a href="https://santhoshvignesh.github.io/my-portfolio/" target="_blank">santhoshvignesh.github.io/my-portfolio</a></p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <p>Built with passion for design and development</p>
+      <p>&copy; 2025 Vignesh A. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <div id="chat-wrapper">
+    <button id="chat-toggle" class="chat-btn">
+        <span class="icon">💬</span>
+    </button>
+
+    <div id="chat-container" class="chat-hidden">
+        <div class="chat-header">
+            <h3>Vignesh's AI Assistant</h3>
+            <button id="close-chat">&times;</button>
+        </div>
+        <div id="chat-messages">
+            <div class="message bot-msg">Hi! I'm Vignesh's virtual assistant. Ask me anything about his projects or skills!</div>
+        </div>
+        <div class="chat-input-area">
+            <input type="text" id="chat-input" placeholder="Type a message..." autocomplete="off">
+            <button id="chat-send">Send</button>
+        </div>
+    </div>
+  </div>
+
+  <script src="portfolio-script.js"></script>
+</body>
+</html>
